@@ -1,0 +1,1 @@
+It's a waypoint marker that players can see ingame, not only on the map similar to Fortnite's Marker. Feel free to use it. I recommend integrating it into your core/base resource rather than running it as a separate standalone resource.
